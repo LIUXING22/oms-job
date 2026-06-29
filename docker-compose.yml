@@ -1,0 +1,15 @@
+# OMS 同步系统 — Docker Compose
+services:
+  oms-job:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: oms-api
+    ports:
+      - "8000:8000"
+    environment:
+      - DEBUG=false
+      - LOG_LEVEL=INFO
+    restart: unless-stopped
+    volumes:
+      - ./logs:/app/logs
