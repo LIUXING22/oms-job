@@ -21,7 +21,7 @@ class Settings(BaseSettings):
     log_level: str = "INFO"
 
     # ---- 数据库 ----
-    database_url: str = "postgresql+asyncpg://postgres:feasycom@192.168.100.12:5432/feasy-esl"
+    database_url: str = "postgresql+asyncpg://postgres:feasycom@192.168.100.12:5432/jeecg-boot"
 
     # ---- 电商平台 ----
     ecommerce_api_base_url: str = "https://api.example-ecommerce.com"
