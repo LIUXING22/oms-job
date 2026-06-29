@@ -1,10 +1,11 @@
 # OMS 同步系统 — Docker Compose
 services:
   oms-job:
+    image: 'oms-job:latest'
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: oms-api
+    container_name: oms-job
     ports:
       - "8000:8000"
     environment:
